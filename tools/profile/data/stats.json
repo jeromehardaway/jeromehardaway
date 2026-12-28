@@ -4743,18 +4743,19 @@
   "2026-12-24": 1,
   "2026-12-25": 3,
   "2026-12-26": 13,
-  "2026-12-27": 0
+  "2026-12-27": 0,
+  "2026-12-28": 5
  },
- "contributions_all_time": 5532,
- "contributions_this_year": 2938,
+ "contributions_all_time": 5537,
+ "contributions_this_year": 2943,
  "created_at": "2014-03-28T21:10:47Z",
- "followers": 788,
+ "followers": 789,
  "login": "jeromehardaway",
  "name": "Jerome Hardaway",
  "ops": [
   {
    "description": "The TypeScript/Next.js platform behind vetswhocode.io and the accelerator.",
-   "forks": 86,
+   "forks": 87,
    "languages": [
     "TypeScript",
     "CSS",
@@ -4788,7 +4789,7 @@
    "forks": 55,
    "languages": [],
    "name": "Prework",
-   "stars": 158,
+   "stars": 159,
    "url": "https://github.com/Vets-Who-Code/Prework"
   },
   {
@@ -5635,7 +5636,7 @@
   }
  ],
  "stars": 209,
- "streak_current": 5,
+ "streak_current": 1,
  "streak_longest": 18,
  "years": [
   2014,
